@@ -1,2 +1,16 @@
 node_modules/
+dist/
+
+# Environment variables
 .env
+.env.*
+!.env.example
+
+# Logs and coverage
+*.log
+coverage/
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
